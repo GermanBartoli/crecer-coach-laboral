@@ -1,11 +1,25 @@
-# CRecer · Celeste Rivero
+<p align="center"><img src="assets/icono.svg" alt="CRecer · Celeste Rivero" width="104" /></p>
 
-**Espacio de coaching laboral y desarrollo profesional con publicaciones, recursos y formas de contacto.**
+<h1 align="center">CRecer · Celeste Rivero</h1>
 
-[![Repositorio](https://img.shields.io/badge/GitHub-GermanBartoli-181717?logo=github)](https://github.com/GermanBartoli/crecer-coach-laboral)
-[![Verificaciones](https://github.com/GermanBartoli/crecer-coach-laboral/actions/workflows/cloudflare.yml/badge.svg)](https://github.com/GermanBartoli/crecer-coach-laboral/actions/workflows/cloudflare.yml)
+<p align="center"><strong>Espacio de coaching laboral y desarrollo profesional con publicaciones, recursos y formas de contacto.</strong></p>
 
-[Abrir en Cloudflare](https://crecer-coach-laboral.pages.dev/) · [Abrir en GitHub Pages](https://germanbartoli.github.io/crecer-coach-laboral/) · [Empezar](#primeros-pasos) · [Mapa del repositorio](#mapa-del-repositorio) · [Autoría](#autoría-de-esta-documentación)
+<p align="center">
+  <a href="https://github.com/GermanBartoli/crecer-coach-laboral/releases"><img src="https://img.shields.io/github/v/release/GermanBartoli/crecer-coach-laboral?label=versión&amp;style=flat-square&amp;color=63457e" alt="Última versión publicada" /></a>
+  <img src="https://img.shields.io/badge/Proyecto-Coaching%20laboral-63457e?style=flat-square" alt="Proyecto · Coaching laboral" />
+  <img src="https://img.shields.io/badge/Funci%C3%B3n-Instagram-63457e?style=flat-square" alt="Función · Instagram" />
+  <img src="https://img.shields.io/badge/Funci%C3%B3n-LinkedIn-63457e?style=flat-square" alt="Función · LinkedIn" />
+  <a href="https://github.com/GermanBartoli/crecer-coach-laboral"><img src="https://img.shields.io/badge/GitHub-GermanBartoli-181717?logo=github" alt="Repositorio" /></a>
+  <a href="https://github.com/GermanBartoli/crecer-coach-laboral/actions/workflows/cloudflare.yml"><img src="https://github.com/GermanBartoli/crecer-coach-laboral/actions/workflows/cloudflare.yml/badge.svg" alt="Verificaciones" /></a>
+</p>
+
+<p align="center">
+  <a href="https://crecer-coach-laboral.pages.dev/">Abrir en Cloudflare</a> ·
+  <a href="https://germanbartoli.github.io/crecer-coach-laboral/">Abrir en GitHub Pages</a> ·
+  <a href="#primeros-pasos">Empezar</a> ·
+  <a href="#mapa-del-repositorio">Mapa del repositorio</a> ·
+  <a href="#autoría-de-esta-documentación">Autoría</a>
+</p>
 
 ![Vista del proyecto: CRecer · Celeste Rivero](docs/images/vista-actual.jpg)
 
