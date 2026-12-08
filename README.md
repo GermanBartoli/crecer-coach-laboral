@@ -5,7 +5,7 @@
 <p align="center"><strong>Espacio de coaching laboral y desarrollo profesional con publicaciones, recursos y formas de contacto.</strong></p>
 
 <p align="center">
-  <a href="https://github.com/GermanBartoli/crecer-coach-laboral/releases"><img src="https://img.shields.io/github/v/release/GermanBartoli/crecer-coach-laboral?label=versión&amp;style=flat-square&amp;color=63457e" alt="Última versión publicada" /></a>
+  <a href="https://github.com/GermanBartoli/crecer-coach-laboral/releases"><img src="https://img.shields.io/github/v/release/GermanBartoli/crecer-coach-laboral?label=versi%C3%B3n&amp;style=flat-square&amp;color=63457e" alt="Última versión publicada" /></a>
   <img src="https://img.shields.io/badge/Proyecto-Coaching%20laboral-63457e?style=flat-square" alt="Proyecto · Coaching laboral" />
   <img src="https://img.shields.io/badge/Funci%C3%B3n-Instagram-63457e?style=flat-square" alt="Función · Instagram" />
   <img src="https://img.shields.io/badge/Funci%C3%B3n-LinkedIn-63457e?style=flat-square" alt="Función · LinkedIn" />
