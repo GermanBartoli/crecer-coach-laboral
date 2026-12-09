@@ -6,6 +6,7 @@
 
 <p align="center">
   <a href="https://github.com/GermanBartoli/crecer-coach-laboral/releases"><img src="https://img.shields.io/github/v/release/GermanBartoli/crecer-coach-laboral?label=versi%C3%B3n&amp;style=flat-square&amp;color=63457e" alt="Última versión publicada" /></a>
+  <img src="https://img.shields.io/badge/Tecnolog%C3%ADa-HTML%20%2B%20JavaScript-63457e?style=flat-square" alt="Tecnología · HTML + JavaScript" />
   <img src="https://img.shields.io/badge/Proyecto-Coaching%20laboral-63457e?style=flat-square" alt="Proyecto · Coaching laboral" />
   <img src="https://img.shields.io/badge/Funci%C3%B3n-Instagram-63457e?style=flat-square" alt="Función · Instagram" />
   <img src="https://img.shields.io/badge/Funci%C3%B3n-LinkedIn-63457e?style=flat-square" alt="Función · LinkedIn" />
