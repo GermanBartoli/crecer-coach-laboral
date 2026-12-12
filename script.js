@@ -3,8 +3,22 @@ const image=document.querySelector('#post-image');
 const video=document.querySelector('#post-video');
 let activePost=null, imageIndex=0;
 const menu=document.querySelector('.menu');
-menu.addEventListener('click',()=>{const open=menu.getAttribute('aria-expanded')!=='true';menu.setAttribute('aria-expanded',String(open));document.querySelector('#nav').classList.toggle('open',open);});
-document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>{menu.setAttribute('aria-expanded','false');document.querySelector('#nav').classList.remove('open');}));
+const navegacion=document.querySelector('#nav');
+function mostrarMenu(abierto){
+  menu.setAttribute('aria-expanded',String(abierto));
+  menu.setAttribute('aria-label',abierto?'Cerrar menú':'Abrir menú');
+  navegacion.classList.toggle('open',abierto);
+}
+menu.addEventListener('click',()=>mostrarMenu(!navegacion.classList.contains('open')));
+navegacion.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>mostrarMenu(false)));
+document.addEventListener('keydown',evento=>{
+  if(evento.key!=='Escape'||!navegacion.classList.contains('open'))return;
+  mostrarMenu(false);
+  menu.focus();
+});
+document.addEventListener('focusin',({target})=>{
+  if(navegacion.classList.contains('open')&&!navegacion.contains(target)&&!menu.contains(target))mostrarMenu(false);
+});
 const contactForm=document.querySelector('#contact-form');
 contactForm.addEventListener('submit',async event=>{
   event.preventDefault();
