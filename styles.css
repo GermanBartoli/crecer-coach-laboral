@@ -15,6 +15,8 @@
   .orbit{height:420px;bottom:auto}
   .portrait-tag{position:relative;left:auto;bottom:auto;margin-top:-18px;padding:16px;z-index:1}
   .note{position:relative;right:auto;bottom:auto;transform:none;margin-top:16px;padding:20px;font-size:27px}
+  .hero-copy .actions,.hero-note{margin-right:130px}
+  .hero-copy .actions{flex-wrap:wrap;row-gap:8px}
   .hero-note{align-items:flex-start}
   .hero-note>span{flex-shrink:0;line-height:1}
   .ribbon{flex-direction:column;align-items:center;gap:12px;text-align:center}
@@ -40,6 +42,9 @@
   .journal-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .journal-card { min-width: 0; overflow-wrap: anywhere; }
   .journal-card img { max-width: 100%; }
+}
+@media (max-width: 359px) {
+  .hero-copy .actions .button { gap: 6px; padding-inline: 9px; }
 }
 @media (max-width: 420px) {
   .services { grid-template-columns: 1fr; }
