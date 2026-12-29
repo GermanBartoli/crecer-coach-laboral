@@ -8,3 +8,4 @@ docs/capturas/
 scripts/prepare-content.js
 /dist/
 /dist-github/
+/coverage/

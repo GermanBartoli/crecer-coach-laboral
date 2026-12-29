@@ -7,7 +7,13 @@
     "build": "node scripts/build.js",
     "check": "node --check script.js && node --check scripts/build.js",
     "dev": "node scripts/dev.js",
-    "test": "node --test"
+    "test": "bun test --isolate --no-env-file --no-install ./tests/",
+    "test:node": "node --test",
+    "cobertura": "bun run test --coverage",
+    "verificar": "bun run --parallel lint check cobertura",
+    "lint": "bun lint --no-script",
+    "fmt": "bun fmt --no-script --changed=HEAD \"**/*.{js,jsx,mjs,cjs,ts,tsx,mts,cts}\"",
+    "fmt:check": "bun run fmt --check"
   },
   "packageManager": "pnpm@12.31.0"
 }
